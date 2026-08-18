@@ -14,7 +14,7 @@ Backend developer specializing in healthcare API integration, workflow automatio
 - **[eCW SMART Launch](https://github.com/SpeedyM28/ecw-emr-launch)** - SMART on FHIR implementation for eClinicalWorks
 
 ## 🌐 Connect
-- **Portfolio:** [jamil-bitar-engineer.vercel.app](https://jamil-bitar-engineer.vercel.app)
+- **Portfolio:** [jamil-bitar-engineer.vercel.app](https://jamilbitar-engineer.vercel.app)
 - **LinkedIn:** [linkedin.com/in/jamil-bitar](https://linkedin.com/in/jamil-bitar)
 - **Email:** business.with.jamil@gmail.com
 
